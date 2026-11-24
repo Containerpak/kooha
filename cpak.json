@@ -4,7 +4,7 @@
   "name": "Kooha",
   "description": "Record the desktop and microphone with a focused GTK interface.",
   "version": "2.3.2",
-  "image": "ghcr.io/containerpak/kooha@sha256:2bdfa846168279015bff51f4224a22947bffc5aae7eff14278645e2d3f472cb8",
+  "image": "ghcr.io/containerpak/kooha@sha256:7c171c7f8c47353c8ff209a30bddecf2c31d269aa5f6f815a0e55852ebf7c4c6",
   "binaries": [
     "/usr/bin/kooha"
   ],
